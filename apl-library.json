@@ -1,20 +1,20 @@
 {
-  "name": "pytest_rerunfailures",
-  "package": "pytest-rerunfailures",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_rerunfailures — مكتبة pytest_rerunfailures للغة APL للغة APL",
-  "description": "مكتبة pytest_rerunfailures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_rerunfailures.",
-  "entry": "pytest_rerunfailures_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-rerunfailures"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_rerunfailures"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_rerunfailures"
+ "name": "pytest_rerunfailures",
+ "package": "pytest-rerunfailures",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_rerunfailures للغة APL",
+ "description": "مكتبة pytest_rerunfailures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_rerunfailures.",
+ "entry": "pytest_rerunfailures_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-rerunfailures"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_rerunfailures"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_rerunfailures"
 }
